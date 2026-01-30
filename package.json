@@ -1,0 +1,16 @@
+{
+  "name": "unfold-life",
+  "version": "1.0.0",
+  "description": "人生坐标 - 基于AI的人生探索工具",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "install:all": "yarn install && cd frontend && yarn install && cd ../backend && yarn install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
